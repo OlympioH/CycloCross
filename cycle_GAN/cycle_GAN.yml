@@ -1,0 +1,23 @@
+name: cycle_GAN
+channels:
+  - nvidia
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - ipykernel
+  - jupyterlab
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - anndata
+  - scanpy
+  - umap-learn
+  - h5py
+  - pytorch=2.5.*
+  - pytorch-cuda=12.1
+  - torchvision=0.20.*
+  - pip

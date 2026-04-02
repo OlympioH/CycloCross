@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Large data files
+*.h5ad
+*.h5
+*.hdf5
+
+# Data directories
+processed_data/
+single_cell_sorted/
+cycle_GAN/dataset5/
+cycle_GAN/batch_effect/
+cycle_GAN/scGAN/
+cycle_GAN/scGAN.zip
+
+# Results and output directories
+cycle_GAN/results_*/
+cycle_GAN/Images/
+cycle_GAN/Images_batch_PGCLC/
+cycle_GAN/Time_images/
+cycle_GAN/Time_images_genes/
+cycle_GAN/cycle_GAN/
