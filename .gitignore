@@ -8,24 +8,46 @@ wheels/
 
 # Virtual environments
 .venv
+venv/
+env/
 
-# Large data files
+# Jupyter
+.ipynb_checkpoints/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Large data files (use Git LFS for these — see .gitattributes)
 *.h5ad
 *.h5
 *.hdf5
 
-# Data directories
+# Large expression matrices (>100 MB, use Git LFS)
+cycle_GAN/batch_effect/dataset*/b*_exprs.txt
+
+# Data directories (raw / processed single-cell data)
 processed_data/
 single_cell_sorted/
 cycle_GAN/dataset5/
-cycle_GAN/batch_effect/
 cycle_GAN/scGAN/
 cycle_GAN/scGAN.zip
 
-# Results and output directories
+# Results: exclude everything except needed generator weights and metrics CSVs
 cycle_GAN/results_*/
+# Un-exclude the specific generator checkpoints used for inference
+!cycle_GAN/results_batch_dataset5_conditional/
+!cycle_GAN/results_batch_dataset5_conditional/expe_060226_ratio_condition_2/
+!cycle_GAN/results_batch_dataset5_conditional/expe_060226_ratio_condition_2/generator12_weights_step_28000
+!cycle_GAN/results_batch_dataset5_conditional/expe_060226_ratio_condition_2/generator21_weights_step_28000
+!cycle_GAN/results_batch_dataset5_conditional/expe_120226_ratio_condition_10/
+!cycle_GAN/results_batch_dataset5_conditional/expe_120226_ratio_condition_10/generator12_weights_step_24000
+!cycle_GAN/results_batch_dataset5_conditional/expe_120226_ratio_condition_10/generator21_weights_step_24000
+
+# Training image outputs
 cycle_GAN/Images/
 cycle_GAN/Images_batch_PGCLC/
+cycle_GAN/Images_post_recode/
 cycle_GAN/Time_images/
 cycle_GAN/Time_images_genes/
 cycle_GAN/cycle_GAN/

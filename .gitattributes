@@ -1,0 +1,15 @@
+# Git LFS tracking for large binary files.
+# Run `git lfs install` and `git lfs track` after cloning to activate.
+
+# Single-cell data
+*.h5ad filter=lfs diff=lfs merge=lfs -text
+*.h5   filter=lfs diff=lfs merge=lfs -text
+*.hdf5 filter=lfs diff=lfs merge=lfs -text
+
+# Gene expression matrices (large text files)
+cycle_GAN/batch_effect/dataset*/b*_exprs.txt filter=lfs diff=lfs merge=lfs -text
+
+# PyTorch model weights (no extension, matched by path pattern)
+cycle_GAN/results_*/**/generator*_weights_step_* filter=lfs diff=lfs merge=lfs -text
+cycle_GAN/results_*/**/discriminator*_weights_step_* filter=lfs diff=lfs merge=lfs -text
+cycle_GAN/results_recode_*/*_weights_step_* filter=lfs diff=lfs merge=lfs -text
