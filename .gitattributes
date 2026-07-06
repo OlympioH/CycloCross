@@ -8,8 +8,10 @@
 
 # Gene expression matrices (large text files)
 cycle_GAN/batch_effect/dataset*/b*_exprs.txt filter=lfs diff=lfs merge=lfs -text
+cycle_GAN/data/b*_exprs.txt filter=lfs diff=lfs merge=lfs -text
 
 # PyTorch model weights (no extension, matched by path pattern)
 cycle_GAN/results_*/**/generator*_weights_step_* filter=lfs diff=lfs merge=lfs -text
 cycle_GAN/results_*/**/discriminator*_weights_step_* filter=lfs diff=lfs merge=lfs -text
 cycle_GAN/results_recode_*/*_weights_step_* filter=lfs diff=lfs merge=lfs -text
+cycle_GAN/trained_networks/**/generator* filter=lfs diff=lfs merge=lfs -text
